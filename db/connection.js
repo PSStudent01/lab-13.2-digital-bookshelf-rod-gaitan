@@ -17,8 +17,8 @@ const connectDB = async () => {
 };
 
 //main(); //calling 'main' function
-connectDB() //calling 'connectDB' function
-//module.exports = connectDB;
+//connectDB() //calling 'connectDB' function
+module.exports = connectDB;
 
 
 
