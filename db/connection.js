@@ -23,10 +23,6 @@ module.exports = connectDB;
 
 
 
-
-
-
-
 /* First attempt at session init!!
 // Session Init I)
 require('dotenv').config(); 
